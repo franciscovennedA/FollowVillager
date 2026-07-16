@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "followvillager",
+  "version": "${version}",
+  "name": "FollowVillager",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/followvillager/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.venned.followvillager.client.MainDataGenerator"
+    ],
+    "client": [
+      "com.venned.followvillager.client.MainClient"
+    ],
+    "main": [
+      "com.venned.followvillager.Main"
+    ]
+  },
+  "mixins": [
+    "followvillager.mixins.json",
+    {
+      "config": "followvillager.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
